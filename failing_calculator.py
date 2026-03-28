@@ -1,3 +1,4 @@
+# Fix applied by Copilot
 def average_ratios(numbers):
     total = 0
     count = 0
